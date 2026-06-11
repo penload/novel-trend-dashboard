@@ -1,0 +1,231 @@
+{
+  "totalWorks": 45,
+  "byPlatform": {
+    "naver_series": 18,
+    "kakao_page": 9,
+    "munpia": 18
+  },
+  "byGenre": {
+    "기타": 32,
+    "판타지": 8,
+    "로맨스": 2,
+    "무협": 3
+  },
+  "byState": {
+    "new": 7,
+    "serial": 29,
+    "completed": 0,
+    "unknown": 9
+  },
+  "topTags": [
+    {
+      "tag": "귀환",
+      "count": 2
+    },
+    {
+      "tag": "탑",
+      "count": 2
+    },
+    {
+      "tag": "게임",
+      "count": 1
+    },
+    {
+      "tag": "공작",
+      "count": 1
+    },
+    {
+      "tag": "재벌",
+      "count": 1
+    },
+    {
+      "tag": "천마",
+      "count": 1
+    },
+    {
+      "tag": "헌터",
+      "count": 1
+    },
+    {
+      "tag": "회귀",
+      "count": 1
+    }
+  ],
+  "topWorks": [
+    {
+      "id": "munpia-0-대필하는 편집자",
+      "platform": "munpia",
+      "platformLabel": "문피아",
+      "title": "대필하는 편집자",
+      "author": "오팔일",
+      "genre": "기타",
+      "state": "serial",
+      "badges": [
+        "새글"
+      ],
+      "tags": [],
+      "metricLabel": "노출지표",
+      "metricValue": 18,
+      "collectedAt": "2026-06-11T04:42:09.705Z",
+      "url": "https://novel.munpia.com/577239"
+    },
+    {
+      "id": "munpia-1-환생 후 신점 봐주니 재벌들이 줄섬",
+      "platform": "munpia",
+      "platformLabel": "문피아",
+      "title": "환생 후 신점 봐주니 재벌들이 줄섬",
+      "author": "염태윤",
+      "genre": "기타",
+      "state": "serial",
+      "badges": [
+        "새글"
+      ],
+      "tags": [
+        "재벌"
+      ],
+      "metricLabel": "노출지표",
+      "metricValue": 17,
+      "collectedAt": "2026-06-11T04:42:09.705Z",
+      "url": "https://novel.munpia.com/573216"
+    },
+    {
+      "id": "munpia-2-검향비록 - 구름과 매화의 노래",
+      "platform": "munpia",
+      "platformLabel": "문피아",
+      "title": "검향비록 - 구름과 매화의 노래",
+      "author": "해검린",
+      "genre": "무협",
+      "state": "serial",
+      "badges": [
+        "새글"
+      ],
+      "tags": [],
+      "metricLabel": "노출지표",
+      "metricValue": 16,
+      "collectedAt": "2026-06-11T04:42:09.705Z",
+      "url": "https://novel.munpia.com/573134"
+    },
+    {
+      "id": "munpia-3-문파막내는 나노머신으로 무공천재",
+      "platform": "munpia",
+      "platformLabel": "문피아",
+      "title": "문파막내는 나노머신으로 무공천재",
+      "author": "아트라",
+      "genre": "무협",
+      "state": "serial",
+      "badges": [
+        "새글"
+      ],
+      "tags": [],
+      "metricLabel": "노출지표",
+      "metricValue": 15,
+      "collectedAt": "2026-06-11T04:42:09.705Z",
+      "url": "https://novel.munpia.com/564152"
+    },
+    {
+      "id": "munpia-4-배우 망생이 게이트에선 왕이 됨",
+      "platform": "munpia",
+      "platformLabel": "문피아",
+      "title": "배우 망생이 게이트에선 왕이 됨",
+      "author": "냉동작가",
+      "genre": "기타",
+      "state": "serial",
+      "badges": [
+        "새글"
+      ],
+      "tags": [],
+      "metricLabel": "노출지표",
+      "metricValue": 14,
+      "collectedAt": "2026-06-11T04:42:09.705Z",
+      "url": "https://novel.munpia.com/573395"
+    },
+    {
+      "id": "munpia-5-나 혼자만 힐러로 각성했지만 하남자라 탑이 무섭다",
+      "platform": "munpia",
+      "platformLabel": "문피아",
+      "title": "나 혼자만 힐러로 각성했지만 하남자라 탑이 무섭다",
+      "author": "당근향",
+      "genre": "판타지",
+      "state": "serial",
+      "badges": [
+        "새글"
+      ],
+      "tags": [
+        "탑"
+      ],
+      "metricLabel": "노출지표",
+      "metricValue": 13,
+      "collectedAt": "2026-06-11T04:42:09.705Z",
+      "url": "https://novel.munpia.com/575322"
+    },
+    {
+      "id": "munpia-6-버려진 소설의 주인공들이 온다",
+      "platform": "munpia",
+      "platformLabel": "문피아",
+      "title": "버려진 소설의 주인공들이 온다",
+      "author": "혈극",
+      "genre": "기타",
+      "state": "serial",
+      "badges": [
+        "새글"
+      ],
+      "tags": [],
+      "metricLabel": "노출지표",
+      "metricValue": 12,
+      "collectedAt": "2026-06-11T04:42:09.705Z",
+      "url": "https://novel.munpia.com/573975"
+    },
+    {
+      "id": "munpia-7-고려군인데 엘프로 착각당함.",
+      "platform": "munpia",
+      "platformLabel": "문피아",
+      "title": "고려군인데 엘프로 착각당함.",
+      "author": "이올루스",
+      "genre": "기타",
+      "state": "serial",
+      "badges": [
+        "새글"
+      ],
+      "tags": [],
+      "metricLabel": "노출지표",
+      "metricValue": 11,
+      "collectedAt": "2026-06-11T04:42:09.705Z",
+      "url": "https://novel.munpia.com/564013"
+    }
+  ],
+  "platformStatus": [
+    {
+      "platform": "naver_series",
+      "label": "네이버 시리즈",
+      "fetched": true,
+      "message": "실시간 공개 페이지에서 수집했습니다.",
+      "url": "https://series.naver.com/novel/home.series",
+      "workCount": 18
+    },
+    {
+      "platform": "kakao_page",
+      "label": "카카오페이지",
+      "fetched": true,
+      "message": "실시간 공개 페이지에서 수집했습니다.",
+      "url": "https://page.kakao.com/",
+      "workCount": 9
+    },
+    {
+      "platform": "munpia",
+      "label": "문피아",
+      "fetched": true,
+      "message": "실시간 공개 페이지에서 수집했습니다.",
+      "url": "https://novel.munpia.com/",
+      "workCount": 18
+    },
+    {
+      "platform": "ridi",
+      "label": "리디",
+      "fetched": false,
+      "message": "Cloudflare 보안 챌린지로 자동 수집이 제한되었습니다. (Cloudflare challenge)",
+      "url": "https://ridibooks.com/webnovel/recommendation",
+      "workCount": 0
+    }
+  ],
+  "collectedAt": "2026-06-11T04:42:09.705Z"
+}

@@ -1,0 +1,3 @@
+[build]
+  command = "npm run collect && npm run build"
+  publish = "dist"

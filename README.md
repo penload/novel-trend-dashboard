@@ -35,7 +35,7 @@ npm run dev
 - Publish directory: `dist`
 
 ## 자동 갱신
-`.github/workflows/update-data.yml` 예시를 사용하면 매일 2회 데이터를 갱신해 커밋할 수 있습니다.
+GitHub Actions 예시 워크플로는 로컬 작업본에서 준비되어 있습니다. 현재 GitHub 토큰에 `workflow` 권한이 없으면 첫 푸시 시 포함되지 않을 수 있으며, 권한 갱신 후 다시 추가하면 됩니다.
 
 ## 한계
 - 일부 플랫폼은 봇 차단 / Cloudflare / 동적 렌더링으로 인해 전체 자동 수집이 제한될 수 있습니다.
